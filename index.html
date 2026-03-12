@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrowthHub Agency</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+
+    <body class="bg-gray-100 text-gray-800">
+        <!-- Navbar -->
+        <nav class="bg-white shadow-md fixed w-full z-10">
+            <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+                <h1 class="text-2xl font-bold text-indigo-600">
+                GrowthHub
+                </h1>
+
+                <!-- menu desktop -->
+
+                <ul class="hidden md:flex gap-8 font-medium ">
+                    <li><a href="#" class="hover:text-indigo-600 transition ">Home</a></li>
+                    <li><a href="#" class="hover:text-indigo-600 transition=">Services</a></li>
+                    <li><a href="#" class="hover:text-indigo-600 transition">Work</a></li>
+                    <li><a href="#" class="hover:text-indigo-600 transition">Team</a></li>
+                    <li><a href="#" class="hover:text-indigo-600 transition">Contact</a></li>
+                </ul>
+
+                <button class="hidden md:block bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2 rounded-lg transition">
+                Free Consultation
+                </button>
+
+                <!-- mobile menu button -->
+
+                <button id="menuBtn" class="md:hidden text-2xl">
+                ☰
+                </button>
+
+            </div>
+
+            <!-- mobile menu -->
+
+            <div id="mobileMenu" class="hidden px-6 pb-4 md:hidden">
+                <ul class="flex flex-col gap-4 font-medium">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Work</a></li>
+                    <li><a href="#">Team</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+                <button class="mt-4 bg-indigo-600 text-white px-5 py-2 rounded-lg">
+                Free Consultation
+                </button>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+
+        <main class="py-20 h-full flex content-center  flex-wrap md:h-screen">
+            <div class=" max-w-7xl m-auto mt-5 px-6 grid grid-cols-1 md:grid-cols-2 items-center gap-10 ">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    We Grow <span class="text-indigo-600"> Your Business Online</span> 
+                    </h2>
+                    <p class="text-gray-600 mb-6">
+                    We help brands scale with modern marketing strategies,
+                    creative campaigns and powerful digital tools.
+                    </p>
+                    <div class="pb-4 flex gap-3">
+                        <div class="flex  gap-1 items-center">
+                            <i class="fa-solid fa-check text-white bg-green-500 pt-0.5 rounded-full text-sm w-6 h-6 text-center"></i>
+                            <p>+10 Years Experience</p>
+                        </div>
+                        <div class="flex  gap-1 items-center">
+                            <i class="fa-solid fa-check text-white bg-green-500 pt-0.5 rounded-full text-sm w-6 h-6 text-center"></i>
+                            <p>+500 Clients</p>
+                        </div>
+                        <div class="flex  gap-1 items-center">
+                            <i class="fa-solid fa-check text-white bg-green-500 pt-0.5 rounded-full text-sm w-6 h-6 text-center"></i>
+                            <p>Professional Team</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <button class="bg-teal-600 hover:bg-teal-700 transition text-white px-6 py-3 rounded-lg w-40">
+                        Start Now
+                        </button>
+                        <button class="border border-gray-400 hover:bg-gray-100 transition px-6 py-3 rounded-lg w-40">
+                        Watch Video
+                        </button>
+                    </div>
+                </div>
+                <div class="flex items-center justify-center ">
+                    <div class="relative w-[700px] h-[320px]  shadow-xl inset-0 bg-gradient-to-r from-teal-500 to-indigo-500 rounded-3xl">
+                        <div class="absolute w-40 h-40 bg-white/60 rounded-full blur-xl bottom-10 left-10"></div>
+                        <div class="absolute w-24 h-24 bg-white/60 rounded-full blur-xl top-10 right-10"></div>
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <i class="w-20 h-20 text-white fa-solid fa-ranking-star text-7xl opacity-80"></i>
+                        </div>
+                        <div class="absolute -bottom-6 -left-10 bg-white rounded-xl shadow-lg px-5 py-4 flex items-center gap-3">
+                            <div class="bg-green-100 p-2 rounded-lg">
+                                <i class="fa-solid fa-user w-6 h-6 text-green-600 text-2xl text-center"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-500 text-sm">Happy Clients</p>
+                                <p class="text-xl font-bold text-gray-800">+500</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Services -->
+        <section class="py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="::after">
+                    <h2 class="text-3xl font-bold text-center mb-2">Our Services</h2>
+                    <p class="text-gray-600 text-center mb-4">Powerful solutions tailored to help your brand succeed in the digital world.</p>
+                    <div class="w-[100px] h-1 bg-indigo-600 mb-12 mx-auto"></div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-gray-50 p-6 rounded-xl shadow-lg hover:shadow-lg  hover:shadow-green-600 transition duration-700 group">
+                        <div class="bg-green-100 p-4 rounded-lg w-[65px] h-[65px] group-hover:bg-green-600 transition duration-700">
+                            <i class="fa-solid fa-magnifying-glass w-6 h-6 text-green-600 text-3xl text-center group-hover:text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold my-4">
+                        SEO Optimization
+                        </h3>
+                        <ul class="text-gray-600 space-y-2">
+                        <li>Keyword Research</li>
+                        <li>Content Optimization</li>
+                        <li>Backlink Strategy</li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-xl shadow-lg hover:shadow-xl hover:shadow-indigo-400 transition duration-700 group">
+                        <div class="bg-indigo-100 p-4 rounded-lg w-[65px] h-[65px] group-hover:bg-indigo-600 transition duration-700">
+                            <i class="fa-solid fa-video w-6 h-6 text-indigo-600 text-3xl text-center group-hover:text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold my-4">
+                        Social Media Marketing
+                        </h3>
+                        <ul class="text-gray-600 space-y-2">
+                        <li>Audience Targeting</li>
+                        <li>Campaign Analysis</li>
+                        <li>Ad Optimization</li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-xl shadow-lg hover:shadow-xl hover:shadow-blue-400 group transition duration-700">
+                        <div class="bg-blue-100 p-4 rounded-lg w-[68px] h-[65px] group-hover:bg-blue-600 transition duration-700">
+                            <i class="fa-solid fa-code w-6 h-6 text-blue-600 text-3xl text-center group-hover:text-white transition duration-700"></i>
+                        </div>
+                        <h3 class="text-xl font-bold my-4">
+                        Website Development
+                        </h3>
+                        <ul class="text-gray-600 space-y-2">
+                        <li>Responsive Design</li>
+                        <li>Fast Performance</li>
+                        <li>Easy Management</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics -->
+        <section class="overflow-hidden bg-gradient-to-r from-teal-500 to-indigo-600 text-white py-16 relative ">
+            <div class="absolute w-40 h-40 bg-white/60 rounded-full blur-sm -bottom-20 left-0"></div>
+            <div class="absolute w-24 h-24 bg-white/60 rounded-full blur-sm -top-10 right-20"></div>
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 text-center gap-8">
+                <div>
+                    <h3 class="text-4xl font-bold">600+</h3>
+                    <p>Happy Clients</p>
+                </div>
+                <div>
+                    <h3 class="text-4xl font-bold">1200+</h3>
+                    <p>Projects Completed</p>
+                </div>
+                <div>
+                    <h3 class="text-4xl font-bold">70+</h3>
+                    <p>Experts</p>
+                </div>
+                <div>
+                    <h3 class="text-4xl font-bold">12+</h3>
+                    <p>Years Experience</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team -->
+        <section class="py-20">
+            <div class="max-w-7xl mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center mb-12 bg-red-">
+                Our Creative Team
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="bg-white rounded-xl shadow hover:shadow-xl transition text-center pb-4 group">
+                        <div class="w-full h-32 bg-gradient-to-r from-lime-300 to-lime-600 rounded-t-xl mb-4 
+                        flex items-center justify-center gap-3 group-hover:from-lime-700 group-hover:to-lime-700 transition duration-300" >
+                            <i class="fa-brands fa-facebook-f bg-white w-8 h-8 p-2 rounded-full text-lime-700 hidden group-hover:block "></i>
+                            <i class="fa-brands fa-instagram bg-white w-8 h-8 p-2 rounded-full text-lime-700 hidden group-hover:block"></i>
+                            <i class="fa-brands fa-linkedin-in bg-white w-8 h-8 p-2 rounded-full text-lime-700 hidden group-hover:block"></i>
+                        </div>
+                        <h3 class="font-semibold ">
+                        Ahmed Hassan
+                        </h3>
+                        <p class="text-gray-500">
+                        Marketing Director
+                        </p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow hover:shadow-xl transition text-center pb-4 group">
+                            <div class="w-full h-32 bg-gradient-to-r from-green-300 to-green-600 rounded-t-xl mb-4 
+                        flex items-center justify-center gap-3 group-hover:from-green-700 group-hover:to-green-700 transition duration-300" >
+                            <i class="fa-brands fa-facebook-f bg-white w-8 h-8 p-2 rounded-full text-green-700 hidden group-hover:block "></i>
+                            <i class="fa-brands fa-instagram bg-white w-8 h-8 p-2 rounded-full text-green-700 hidden group-hover:block"></i>
+                            <i class="fa-brands fa-linkedin-in bg-white w-8 h-8 p-2 rounded-full text-green-700 hidden group-hover:block"></i>
+                        </div>
+                        <h3 class="font-semibold">
+                        Sara Ali
+                        </h3>
+                        <p class="text-gray-500">
+                        SEO Specialist
+                        </p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow hover:shadow-xl transition text-center pb-4 group">
+                            <div class="w-full h-32 bg-gradient-to-r from-emerald-300 to-emerald-600 rounded-t-xl mb-4 
+                        flex items-center justify-center gap-3 group-hover:from-emerald-700 group-hover:to-emerald-700 transition duration-300" >
+                            <i class="fa-brands fa-facebook-f bg-white w-8 h-8 p-2 rounded-full text-emerald-700 hidden group-hover:block "></i>
+                            <i class="fa-brands fa-instagram bg-white w-8 h-8 p-2 rounded-full text-emerald-700 hidden group-hover:block"></i>
+                            <i class="fa-brands fa-linkedin-in bg-white w-8 h-8 p-2 rounded-full text-emerald-700 hidden group-hover:block"></i>
+                        </div>
+                        <h3 class="font-semibold">
+                        Mohamed Adel
+                        </h3>
+                        <p class="text-gray-500">
+                        Web Developer
+                        </p>
+                    </div>
+                    <div class="bg-white  rounded-xl shadow hover:shadow-xl transition text-center pb-4 group">
+                            <div class="w-full h-32 bg-gradient-to-r from-teal-300 to-teal-600 rounded-t-xl mb-4 
+                        flex items-center justify-center gap-3 group-hover:from-teal-700 group-hover:to-teal-700 transition duration-300" >
+                            <i class="fa-brands fa-facebook-f bg-white w-8 h-8 p-2 rounded-full text-teal-700 hidden group-hover:block "></i>
+                            <i class="fa-brands fa-instagram bg-white w-8 h-8 p-2 rounded-full text-teal-700 hidden group-hover:block"></i>
+                            <i class="fa-brands fa-linkedin-in bg-white w-8 h-8 p-2 rounded-full text-teal-700 hidden group-hover:block"></i>
+                        </div>
+                        <h3 class="font-semibold">
+                        Nour Khaled
+                        </h3>
+                        <p class="text-gray-500">
+                        Graphic Designer
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Contact -->
+        <section class="bg-gray-900 text-white py-20">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 ">
+                <div class="bg-gray-800 p-8 rounded-xl">
+                    <h2 class="text-2xl font-bold mb-4">
+                    Contact Us
+                    </h2>
+                    <form class="space-y-4">
+                    <input 
+                    type="text" required class="w-full p-3 rounded-xl text-black h-10 bg-gray-500 placeholder-white outline-none focus:border-2 border-blue-800" placeholder="Full Name">
+                    <input type="email" required class="w-full p-3 rounded-xl text-black h-10 bg-gray-500 placeholder-white outline-none focus:border-2 border-blue-800" placeholder="Email Address">
+                    <textarea  required  class="w-full p-3 rounded-xl text-white bg-gray-500 placeholder-white outline-none focus:border-2 border-blue-800"  placeholder="Message"></textarea>
+                    <button class="bg-indigo-500 hover:bg-indigo-600 transition px-6 py-3 rounded-xl w-full">
+                    Send Message
+                    </button>
+                    </form>
+                </div>
+                <div class="bg-gray-800 p-8 rounded-xl">
+                    <h2 class="text-2xl font-semibold mb-4">
+                    Contact Information
+                    </h2>
+                    <div class="flex gap-4 mb-2">
+                        <i class="fa-solid fa-location-dot text-indigo-400 w-8 h-8 text-center bg-indigo-900 p-2 rounded-lg"></i>
+                        <div>
+                            <p class="text-[10px]">Address </p>
+                            <p>Cairo, Egypt</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 mb-2">
+                        <i class="fa-solid fa-phone text-indigo-400 w-8 h-8 text-center bg-indigo-900 p-2 rounded-lg"></i>
+                        <div>
+                            <p class="text-[10px]">Phone </p>
+                            <p>+20 123 456 789</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <i class="fa-solid fa-envelope text-indigo-500 w-8 h-8 text-center bg-indigo-900 p-2 rounded-lg"></i>
+                        <div>
+                            <p class="text-[10px]">Email </p>
+                            <p>info@growthhub.com</p>
+                        </div>
+                    </div>
+                    <div class="flex justify-center items-center h-48 mt-6 bg-indigo-500 rounded-lg gap-4 hover:bg-indigo-600">
+                        <i class="fa-regular fa-map text-5xl text-gray-300"></i>
+                        <p class="text-white ">Our Location</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-black text-white text-center py-6">
+        <p> © 2026 GrowthHub Agency. All Rights Reserved.</p>
+        </footer>
+        <!-- Mobile Menu Script -->
+        <script>
+        const btn = document.getElementById("menuBtn")
+        const menu = document.getElementById("mobileMenu")
+        btn.addEventListener("click", () => {
+        menu.classList.toggle("hidden")
+        })
+        </script>
+    </body>
+</html>
